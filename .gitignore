@@ -1,0 +1,31 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log
+
+# Backend exclusions
+backend/.env
+backend/Uploads/
+
+# Frontend build output
+frontend/build/
+
+# Logs
+*.log
+*.log.*
+
+# IDE/Editor files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.cache
